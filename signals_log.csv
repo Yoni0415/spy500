@@ -263,3 +263,6 @@ date,ticker,action,price,sma200,invested,changed,commission_pct,commission_cost_
 2026-11-30,SPY,HOLD,732.92,733.6,False,False,0.006,,,,,
 2026-11-30,QQQ,HOLD,658.15,683.98,False,False,0.006,,,,,
 2026-11-30,GLD,HOLD,332.15,402.57,False,False,0.006,,,,,
+2026-12-02,SPY,HOLD,738.83,734.17,False,False,0.006,,,,,
+2026-12-02,QQQ,HOLD,665.69,684.64,False,False,0.006,,,,,
+2026-12-02,GLD,HOLD,333.53,401.34,False,False,0.006,,,,,
